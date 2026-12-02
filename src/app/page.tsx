@@ -24,14 +24,14 @@ export const metadata: Metadata = {
     title: "Web Design & SEO Agency for B2B in India",
     description:
       "Grow your manufacturing business with a B2B web design and SEO agency in India. Build a buyer-ready website that showcases your products.",
-    images: ["https://digitalkangaroos.com/OG_IMAGE_PATH.png"],
+    images: ["https://digitalkangaroos.com/kangro-logo.png"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Web Design & SEO Agency for B2B in India",
     description:
       "Grow your manufacturing business with a B2B web design and SEO agency in India. Build a buyer-ready website that showcases your products.",
-    images: ["https://digitalkangaroos.com/OG_IMAGE_PATH.png"],
+    images: ["https://digitalkangaroos.com/kangro-logo.png"],
   },
 };
 
