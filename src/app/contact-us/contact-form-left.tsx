@@ -18,7 +18,7 @@ const contactData = [
     icon: "/conact3.png",
     title: "TALK TO US",
     phone: "+91 98148-20845 ( CALL / WHATSAPP ) ",
-    email: "info@digitalkangaroos.com",
+    emailParts: ["info", "digitalkangaroos.com"] as const,
   },
 ];
 
@@ -60,16 +60,17 @@ export default function Local() {
                 </a> </div> 
               )}
              
-              {item.email && (
+              {item.emailParts && (
                 <a
-                  href="#"
+                  href="#email"
                   onClick={(e) => {
                     e.preventDefault();
-                    window.location.href = `mailto:${item.email}`;
+                    const addr = item.emailParts.join(String.fromCharCode(64));
+                    window.location.href = `mailto:${addr}`;
                   }}
                   className="contact-email text-[#333333]"
                 >
-                  {item.email.replace("@", "[at]").replace(".", "[dot]")}
+                  {`${item.emailParts[0]}[at]${item.emailParts[1].replace(".", "[dot]")}`}
                 </a>
               )}
             </div>

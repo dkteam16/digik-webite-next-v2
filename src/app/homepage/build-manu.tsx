@@ -109,10 +109,10 @@ export default function BuildManu() {
                 <Image
                     src="/newbuild.png"
                     alt="logo "
-                    width={400}
-                    height={300}
-                    sizes="100vw"
-                    className="imagee-stlakdsd"  
+                    width={1236}
+                    height={816}
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="imagee-stlakdsd h-auto"  
                     priority
                     />
           </div>
@@ -121,10 +121,10 @@ export default function BuildManu() {
                 <Image
                     src="/builds.png"
                     alt="logo "
-                    width={400}
-                    height={300}
+                    width={1404}
+                    height={968}
                     sizes="100vw"
-                    className="imagee-stlakdsd"  
+                    className="imagee-stlakdsd h-auto"  
                     priority
                     />
         </div>
@@ -133,7 +133,7 @@ export default function BuildManu() {
 
       {/* --- Bottom Right Badge --- */}
       <div className="absolute  built-botm-img  ">
-        <a href="http://cartpotato.com/" target="_blank" rel="noopener noreferrer" className="contents"><Image src="/cartshop-new.png" alt="Digital Kangaroos" width={300} height={200} className="w-full h-auto animate-spin-slow" priority /></a>
+        <a href="http://cartpotato.com/" target="_blank" rel="noopener noreferrer" className="contents"><Image src="/cartshop-new.png" alt="Digital Kangaroos" width={210} height={210} sizes="(max-width: 768px) 110px, 210px" className="w-full h-auto animate-spin-slow" priority /></a>
       </div>
 
     </section>

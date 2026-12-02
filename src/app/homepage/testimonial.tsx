@@ -51,20 +51,20 @@ export default function TestimonialSlider() {
             <Image 
                    src="/google.png"
                    alt="logo logo"
-                   width={200}
-                   height={100}
-                   sizes="100vw"
-                   className="google-testi absolute"  
+                   width={170}
+                   height={170}
+                   sizes="(max-width: 768px) 117px, 170px"
+                   className="google-testi absolute h-auto"  
                    priority
                    />
    <div className='testimonisal-top text-center'>
        <Image
                    src="/kangro-logo.png"
                    alt="logo logo"
-                   width={200}
-                   height={100}
-                   sizes="100vw"
-                   className="imagee-stlak"  
+                   width={124}
+                   height={117}
+                   sizes="124px"
+                   className="imagee-stlak h-auto"  
                    priority
                    />
         <h2>TESTIMONIALS</h2>
@@ -110,7 +110,7 @@ export default function TestimonialSlider() {
               className={`ts-slide-card ${cardClass}`}
               onClick={() => setCurrentIndex(index)} // Side wale card par click karne par bhi wo aage aa jayega
             >
-              <Image src={slide.image} alt={slide.title} width={200} height={150} loading="lazy" />
+              <Image src={slide.image} alt={slide.title} width={483} height={483} sizes="(max-width: 768px) 280px, 380px" className="h-auto" loading="lazy" />
             </div>
           );
         })}

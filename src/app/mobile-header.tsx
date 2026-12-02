@@ -131,10 +131,10 @@ export default function MobileHeader() {
                 <Image
                   src="/homelogo.png"
                   alt="logo"
-                  width={0}
-                  height={0}
-                  sizes="70vw"
-                  className="imagee-stlak"
+                  width={426}
+                  height={117}
+                  sizes="160px"
+                  className="imagee-stlak h-auto"
                   priority
                 />
               </Link>

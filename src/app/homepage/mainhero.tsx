@@ -29,8 +29,9 @@ const Hero = () => {
             <Image
               src="/cartshop-new.png"
               alt="Digital Kangaroos"
-              width={300}
-              height={200}
+              width={210}
+              height={210}
+              sizes="(max-width: 768px) 110px, 210px"
               className="w-full h-auto animate-spin-slow"
               priority
             />
@@ -59,10 +60,10 @@ const Hero = () => {
             <Image
               src="/homelogo.png"
               alt="logo logo"
-              width={200}
-              height={100}
-              sizes="100vw"
-              className="imagee-stlakdsdtt"
+              width={426}
+              height={117}
+              sizes="(max-width: 768px) 264px, 426px"
+              className="imagee-stlakdsdtt h-auto"
               priority
             />
             <p>B2B Web Design agency</p>

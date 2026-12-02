@@ -6,10 +6,10 @@ export default function stalkus() {
          <Image
             src="/newstalknew.png"
             alt="logo logo"
-            width={200}
-            height={100}
-            sizes="100vw"
-            className="imagee-stlak"  
+            width={1440}
+            height={1008}
+            sizes="(max-width: 768px) 100vw, 50vw"
+            className="imagee-stlak h-auto"  
             priority
             />    
          
@@ -24,7 +24,7 @@ export default function stalkus() {
                          alt="logo logo"
                          width={30}
                          height={30}
-                         sizes="100vw"
+                         sizes="30px"
                         className=""  
                         priority
                         /></a>
@@ -34,7 +34,7 @@ export default function stalkus() {
                   alt="logo logo"
                   width={30}
                   height={30}
-                  sizes="100vw"
+                  sizes="30px"
             className=""  
             priority
             /></a>
@@ -44,7 +44,7 @@ export default function stalkus() {
             alt="logo logo"
             width={30}
             height={30}
-            sizes="100vw"
+            sizes="30px"
             className=""  
             priority
             />  </a>
@@ -54,7 +54,7 @@ export default function stalkus() {
             alt="logo logo"
             width={30}
             height={30}
-            sizes="100vw"
+            sizes="30px"
             className=""  
             priority
             /> </a>
@@ -64,7 +64,7 @@ export default function stalkus() {
             alt="logo logo"
             width={30}
             height={30}
-            sizes="100vw"
+            sizes="30px"
             className=""  
             priority
             />  </a>

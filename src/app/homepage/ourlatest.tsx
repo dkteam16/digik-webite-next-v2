@@ -54,8 +54,9 @@ const Ourlatest = () => {
   <Image
     src={item.image}
     alt={item.title}
-    width={800}
-    height={600}
+    width={598}
+    height={500}
+    sizes="(max-width: 768px) 100vw, 30vw"
     className="block w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
   />
 

@@ -49,7 +49,7 @@
 //   );
 // }
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Days_One, Rajdhani } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import Header from "./header";
@@ -65,6 +65,20 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+});
+
+const daysOne = Days_One({
+  weight: "400",
+  subsets: ["latin"],
+  variable: "--font-days-one",
+  display: "swap",
+});
+
+const rajdhani = Rajdhani({
+  weight: ["300", "400", "500", "600", "700"],
+  subsets: ["latin"],
+  variable: "--font-rajdhani",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -88,7 +102,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${daysOne.variable} ${rajdhani.variable} h-full antialiased`}
     >
       <head>
         <script
