@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import WebMobile from "./web-seo-mobile";
 
 type Service = {
@@ -95,10 +96,13 @@ const ServicesSection = () => {
               >
                 {/* Image Icon */}
                 <div className="w-12 h-12 web-seo-bottom-img flex items-center justify-center">
-                  <img
+                  <Image
                     src={service.img}
                     alt={service.title}
+                    width={48}
+                    height={48}
                     className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300"
+                    loading="lazy"
                   />
                 </div>
 

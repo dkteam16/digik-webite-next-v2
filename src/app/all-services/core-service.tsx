@@ -103,10 +103,13 @@ const ServicesSection = () => {
               >
                 {/* Image Icon Wrapper */}
                 <div className="w-12 h-12 web-seo-bottom-img  flex items-center justify-center">
-                  <img 
-                    src={service.img} 
-                    alt={"logo"} 
+                  <Image
+                    src={service.img}
+                    alt={"logo"}
+                    width={48}
+                    height={48}
                     className="   group-hover:scale-110 "
+                    loading="lazy"
                   />
                 </div>
 

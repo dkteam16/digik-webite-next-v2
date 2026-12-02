@@ -135,6 +135,7 @@
  "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { getWPWorkPosts, type Blog } from "@/lib/wordpress";
 
@@ -198,10 +199,14 @@ export default function WorkPage() {
               >
                 <div className="workImageThumb">
                   {workImage ? (
-                    <img
+                    <Image
                       src={workImage}
                       alt={work.title}
+                      width={400}
+                      height={300}
                       className="workImage"
+                      loading="lazy"
+                      unoptimized
                     />
                   ) : (
                     <div className="placeholder">No Image</div>

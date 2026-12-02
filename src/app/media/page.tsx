@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: {
@@ -40,11 +41,14 @@ export default function MediaPage() {
             {mediaItems.map((item, index) => (
                 <div className="min-w-0" key={index}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
+                <Image
                     src={item.src}
                     alt={item.alt}
+                    width={400}
+                    height={300}
                     loading="lazy"
                     className="block h-auto w-full"
+                    unoptimized
                 />
 
                 {item.title && (

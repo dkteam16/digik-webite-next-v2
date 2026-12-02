@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from "next/image";
 import BrifMobile from "./brif-rank-mobile"
 
 const stages = [
@@ -60,10 +61,13 @@ export default function HowWeWork() {
                           {stages.map((stage) => (
                               <div key={stage.id} className="flex flex-col items-start text-left   brif-div">
                                 <div className="w-20 h-20 bg-white rounded-2xl shadow-[0_8px_25px_rgba(0,0,0,0.06)] flex items-center justify-center mb-8 border border-gray-50 group hover:scale-105 transition-transform duration-300">
-                                    <img 
-                                    src={stage.icon} 
-                                    alt={stage.title} 
-                                    className="w-10 h-10 object-contain" 
+                                    <Image
+                                    src={stage.icon}
+                                    alt={stage.title}
+                                    width={40}
+                                    height={40}
+                                    className="w-10 h-10 object-contain"
+                                    loading="lazy"
                                     />
                                 </div>
                                 <h3 className="uppercase">

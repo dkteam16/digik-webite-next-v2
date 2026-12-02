@@ -51,8 +51,8 @@ export default function TestimonialSlider() {
             <Image 
                    src="/google.png"
                    alt="logo logo"
-                   width={0}
-                   height={0}
+                   width={200}
+                   height={100}
                    sizes="100vw"
                    className="google-testi absolute"  
                    priority
@@ -61,8 +61,8 @@ export default function TestimonialSlider() {
        <Image
                    src="/kangro-logo.png"
                    alt="logo logo"
-                   width={0}
-                   height={0}
+                   width={200}
+                   height={100}
                    sizes="100vw"
                    className="imagee-stlak"  
                    priority
@@ -110,7 +110,7 @@ export default function TestimonialSlider() {
               className={`ts-slide-card ${cardClass}`}
               onClick={() => setCurrentIndex(index)} // Side wale card par click karne par bhi wo aage aa jayega
             >
-              <img src={slide.image} alt={slide.title} />
+              <Image src={slide.image} alt={slide.title} width={200} height={150} loading="lazy" />
             </div>
           );
         })}

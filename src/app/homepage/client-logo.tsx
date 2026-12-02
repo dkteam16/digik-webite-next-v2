@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 
 const clientLogos = [
   "/clientlogo/clientlogo1.png", "/clientlogo/clientlogo2.png", "/clientlogo/clientlogo3.png", 
@@ -30,10 +31,13 @@ export default function ClientsSection() {
       key={index}
       className="dsafsvfbtre "
     >
-      <img
+      <Image
         src={logo}
         alt={`Client ${index + 1}`}
+        width={100}
+        height={50}
         className=" "
+        loading="lazy"
       />
     </div>
   ))}

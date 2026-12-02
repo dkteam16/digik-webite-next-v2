@@ -6,8 +6,8 @@ export default function stalkus() {
          <Image
             src="/newstalknew.png"
             alt="logo logo"
-            width={0}
-            height={0}
+            width={200}
+            height={100}
             sizes="100vw"
             className="imagee-stlak"  
             priority
@@ -22,8 +22,8 @@ export default function stalkus() {
                        <Image
                          src="/face.png"
                          alt="logo logo"
-                         width={0}
-                         height={0}
+                         width={30}
+                         height={30}
                          sizes="100vw"
                         className=""  
                         priority
@@ -32,8 +32,8 @@ export default function stalkus() {
                 <Image
                   src="/link.png"
                   alt="logo logo"
-                  width={0}
-                  height={0}
+                  width={30}
+                  height={30}
                   sizes="100vw"
             className=""  
             priority
@@ -42,8 +42,8 @@ export default function stalkus() {
                 <Image
             src="/insta.png"
             alt="logo logo"
-            width={0}
-            height={0}
+            width={30}
+            height={30}
             sizes="100vw"
             className=""  
             priority
@@ -52,8 +52,8 @@ export default function stalkus() {
               <Image
             src="/whatsp.png"
             alt="logo logo"
-            width={0}
-            height={0}
+            width={30}
+            height={30}
             sizes="100vw"
             className=""  
             priority
@@ -62,8 +62,8 @@ export default function stalkus() {
               <Image
             src="/youtube.png"
             alt="logo logo"
-            width={0}
-            height={0}
+            width={30}
+            height={30}
             sizes="100vw"
             className=""  
             priority

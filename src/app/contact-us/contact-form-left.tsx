@@ -1,3 +1,4 @@
+"use client";
 import Image from "next/image";
 
 const contactData = [
@@ -61,10 +62,14 @@ export default function Local() {
              
               {item.email && (
                 <a
-                  href={`mailto:${item.email}`}
+                  href="#"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    window.location.href = `mailto:${item.email}`;
+                  }}
                   className="contact-email text-[#333333]"
                 >
-                  {item.email}
+                  {item.email.replace("@", "[at]").replace(".", "[dot]")}
                 </a>
               )}
             </div>

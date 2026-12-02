@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 
 import { Blog, formatWPPost, WPPost, WP_API_BASE } from "@/lib/wordpress";
@@ -189,14 +190,14 @@ export default function BlogPage() {
 
                   {blog.featured_image ? (
 
-                    <img
-                      src={
-                        blog.featured_image
-                      }
-                      alt={
-                        blog.title
-                      }
+                    <Image
+                      src={blog.featured_image}
+                      alt={blog.title}
+                      width={800}
+                      height={400}
                       className="blog-image"
+                      loading="lazy"
+                      unoptimized
                     />
 
                   ) : (
