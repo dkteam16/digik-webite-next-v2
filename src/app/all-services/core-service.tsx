@@ -65,6 +65,13 @@ const servicesData = [
     description: "Google Business Profile optimisation, local citation building, and map pack ranking; combined with generative search optimisation to ensure manufacturers appear wherever buyers are searching, whether in Google Maps, local results, or AI-generated answers.",
     tags: ["Google Business", "Local SEO", "Map Pack", "Generative Search", "City Targeting"],
     img: "/allservice/core9.png"
+  },
+  {
+    id:10,
+    title: "AI Automation Services",
+    description: "Custom AI automation solutions that eliminate manual tasks, automate business workflows, and connect your CRM, ERP, websites, and business applications. From AI chatbots and intelligent agents to end-to-end process automation, we help businesses improve efficiency and scale smarter.",
+    tags: ["AI Workflow Automation", "AI Agents", " Business Process Automation ", "CRM & ERP Integration"],
+    img: "chatbot.png"
   }
 ];
 
@@ -87,7 +94,8 @@ const ServicesSection = () => {
       {/* --- Services Grid Mapping --- */}
       <div className='desktop-view'>
           <div className="grid web-seo-bottom grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 relative">
-             <a href="http://cartpotato.com/" target="_blank" rel="noopener noreferrer" className="contents"><Image
+             <a href="http://cartpotato.com/" target="_blank" rel="noopener noreferrer" className="contents">
+             <Image
                 src="/cartshop-new.png"
                 alt="logo"
                 width={0}

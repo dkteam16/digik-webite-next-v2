@@ -4,8 +4,8 @@ import Image from "next/image";
 
 // ✅ Ab 'id' likhne ki zaroorat nahi — jitna chaho copy-paste karo,
 // error kabhi nahi aayega kyunki key automatically index se banegi.
-const missionVisionData = [
-  { 
+const missionVisionData = [ 
+  {  
     subtitle: " ",
     title: "Product Monograph Pages",
     description: "Full product pages with CAS, grade, pharmacopoeial standards, and CoA download links"
