@@ -24,6 +24,12 @@ export default function Footer() {
     }
   };
 
+  const handleEmailClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    const addr = ["info", "digitalkangaroos.com"].join(String.fromCharCode(64));
+    window.location.href = `mailto:${addr}`;
+  };
+
   return (
     <footer className="dk-footer">
       <div className="dk-footer-container">
@@ -35,10 +41,10 @@ export default function Footer() {
               <Image
                 src="/homelogo.png"
                 alt="logo logo"
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="imagee-stlak"
+                width={426}
+                height={117}
+                sizes="(max-width: 768px) 220px, 260px"
+                className="imagee-stlak h-auto"
                 priority
               />
             </Link>
@@ -64,14 +70,14 @@ export default function Footer() {
           </div>
           <div className="dk-contact-item">
             <span className="dk-label-orange">EMAIL:</span>
-            <p><a href="mailto:info@digitalkangaroos.com">
+            <p><a href="#email" aria-label="Email Digital Kangaroos" onClick={handleEmailClick}>
               <Image
                 src="/Email.png"
-                alt="logo logo"
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="dfsgdsgdsgimagee-stlak"
+                alt="Email Digital Kangaroos"
+                width={752}
+                height={51}
+                sizes="230px"
+                className="dfsgdsgdsgimagee-stlak h-auto"
                 priority
               />
               
@@ -120,9 +126,9 @@ export default function Footer() {
                  <Image
                        src="/face.png"
                        alt="logo logo"
-                       width={0}
-                       height={0}
-                       sizes="100vw"
+                       width={36}
+                       height={36}
+                       sizes="36px"
                        className=""  
                        priority
                        />
@@ -131,9 +137,9 @@ export default function Footer() {
                  <Image
                        src="/link.png"
                        alt="logo logo"
-                       width={0}
-                       height={0}
-                       sizes="100vw"
+                       width={36}
+                       height={36}
+                       sizes="36px"
                        className=""  
                        priority
                        />
@@ -142,9 +148,9 @@ export default function Footer() {
                  <Image
                        src="/insta.png"
                        alt="logo logo"
-                       width={0}
-                       height={0}
-                       sizes="100vw"
+                       width={36}
+                       height={36}
+                       sizes="36px"
                        className=""  
                        priority
                        />
@@ -153,9 +159,9 @@ export default function Footer() {
                  <Image
                        src="/whatsp.png"
                        alt="logo logo"
-                       width={0}
-                       height={0}
-                       sizes="100vw"
+                       width={36}
+                       height={36}
+                       sizes="36px"
                        className=""  
                        priority
                        />
@@ -164,9 +170,9 @@ export default function Footer() {
                  <Image
                        src="/youtube.png"
                        alt="logo logo"
-                       width={0}
-                       height={0}
-                       sizes="100vw"
+                       width={36}
+                       height={36}
+                       sizes="36px"
                        className=""  
                        priority
                        />

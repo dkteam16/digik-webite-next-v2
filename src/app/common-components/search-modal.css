@@ -25,8 +25,8 @@
   max-height: 90vh;
   overflow-y: auto;
 }
-.nav button{font-family: Rajdhani, sans-serif !important}
-.sm-panel label,.sm-panel input::placeholder,.sm-panel button{font-family: Rajdhani, sans-serif !important;font-weight:600; }
+.nav button{font-family: var(--font-rajdhani), sans-serif !important}
+.sm-panel label,.sm-panel input::placeholder,.sm-panel button{font-family: var(--font-rajdhani), sans-serif !important;font-weight:600; }
 .sm-open .sm-panel {
   transform: translateY(0);
 }

@@ -44,20 +44,22 @@ export default function Kangaroo() {
            </div>
            <div className='kangarooleft-right'>
               <Image
-                 className="desktop-view"
+                 className="desktop-view h-auto"
                  src="/kangaroo.png"
                  alt="logo logo"
-                 width={426}
-                 height={117}
+                 width={519}
+                 height={636}
+                 sizes="(max-width: 768px) 100vw, 35vw"
                  priority
                 />
 
                 <Image
-                 className="mobile-view"
+                 className="mobile-view h-auto"
                  src="/kangaroo-mobile.png"
                  alt="logo logo"
-                 width={426}
-                 height={117}
+                 width={652}
+                 height={787}
+                 sizes="100vw"
                  priority
                 />
            </div>

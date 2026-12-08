@@ -26,8 +26,15 @@ const Hero = () => {
       <section className="relative h-screen overflow-hidden hero-video">
         <div className="image-miannew">
           <a href="http://cartpotato.com/" target="_blank" rel="noopener noreferrer" className="contents">
-           
-          <img src="/cartshop-new.png" alt="Digital Kangaroos" className="w-full h-auto animate-spin-slow" />
+            <Image
+              src="/cartshop-new.png"
+              alt="Digital Kangaroos"
+              width={210}
+              height={210}
+              sizes="(max-width: 768px) 110px, 210px"
+              className="w-full h-auto animate-spin-slow"
+              priority
+            />
           </a>
         </div>
 
@@ -38,6 +45,8 @@ const Hero = () => {
           muted
           loop
           playsInline
+          preload="none"
+          poster="/homelogo.png"
         >
           <source src="/hero-video.mp4" type="video/mp4" />
         </video>
@@ -51,10 +60,10 @@ const Hero = () => {
             <Image
               src="/homelogo.png"
               alt="logo logo"
-              width={0}
-              height={0}
-              sizes="100vw"
-              className="imagee-stlakdsdtt"
+              width={426}
+              height={117}
+              sizes="(max-width: 768px) 264px, 426px"
+              className="imagee-stlakdsdtt h-auto"
               priority
             />
             <p>B2B Web Design agency</p>

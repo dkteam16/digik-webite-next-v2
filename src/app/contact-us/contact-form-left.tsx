@@ -1,3 +1,4 @@
+"use client";
 import Image from "next/image";
 
 const contactData = [
@@ -17,7 +18,7 @@ const contactData = [
     icon: "/conact3.png",
     title: "TALK TO US",
     phone: "+91 98148-20845 ( CALL / WHATSAPP ) ",
-    email: "info@digitalkangaroos.com",
+    emailParts: ["info", "digitalkangaroos.com"] as const,
   },
 ];
 
@@ -59,12 +60,17 @@ export default function Local() {
                 </a> </div> 
               )}
              
-              {item.email && (
+              {item.emailParts && (
                 <a
-                  href={`mailto:${item.email}`}
+                  href="#email"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    const addr = item.emailParts.join(String.fromCharCode(64));
+                    window.location.href = `mailto:${addr}`;
+                  }}
                   className="contact-email text-[#333333]"
                 >
-                  {item.email}
+                  {`${item.emailParts[0]}[at]${item.emailParts[1].replace(".", "[dot]")}`}
                 </a>
               )}
             </div>

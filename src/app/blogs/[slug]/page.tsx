@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Contact from "@/app/blogs/[slug]/blog-contact";
@@ -57,10 +58,14 @@ export default async function SingleBlogPage({
         <article className="single-blog-main">
           {blog.featured_image && (
             <div className="single-blog-image">
-              <img
+              <Image
                 src={blog.featured_image}
                 alt={blog.title}
+                width={800}
+                height={400}
                 className="single-blog-img"
+                loading="lazy"
+                unoptimized
               />
             </div>
           )}
@@ -113,7 +118,15 @@ export default async function SingleBlogPage({
             >
               <div className="side-card-image">
                 {item.featured_image ? (
-                  <img src={item.featured_image} alt={item.title} />
+                  <Image
+                    src={item.featured_image}
+                    alt={item.title}
+                    width={200}
+                    height={150}
+                    className=""
+                    loading="lazy"
+                    unoptimized
+                  />
                 ) : (
                   <div className="side-card-noimg">No Image</div>
                 )}

@@ -313,7 +313,9 @@ export default function Header() {
                   src="/homelogo.png"
                   alt="Digital Kangaroos"
                   width={208}
-                  height={36}
+                  height={57}
+                  sizes="208px"
+                  className="h-auto"
                   priority
                 />
               </Link>
