@@ -71,7 +71,7 @@ const servicesData = [
     title: "AI Automation Services",
     description: "Custom AI automation solutions that eliminate manual tasks, automate business workflows, and connect your CRM, ERP, websites, and business applications. From AI chatbots and intelligent agents to end-to-end process automation, we help businesses improve efficiency and scale smarter.",
     tags: ["AI Workflow Automation", "AI Agents", " Business Process Automation ", "CRM & ERP Integration"],
-    img: "chatbot.png"
+    img: "/chatbot.png"
   }
 ];
 

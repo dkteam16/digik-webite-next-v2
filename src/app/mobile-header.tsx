@@ -32,7 +32,7 @@ const aboutItems: MobileSubItem[] = [
 ========================= */
 const servicesItems: MobileSubItem[] = [
   {
-    name: "AI Automation",
+    name: "AI Automations",
     slug: "ai-automations",
     // desc: "Automate repetitive business processes, streamline workflows, and build intelligent AI-powered systems that help your business operate faster and smarter.",
   },
