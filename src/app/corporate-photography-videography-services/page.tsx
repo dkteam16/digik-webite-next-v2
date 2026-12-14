@@ -3,7 +3,8 @@ import Allinone from "../common-components/allinone"
 import CommonCTA from "../common-components/last-second"
 import Allinonemarque from "@/app/industrial-website-desgin/allinonemarque"
 import Doit from "@/app/corporate-photography-videography-services/do-it" 
- 
+import Modalbanner from "../common-components/modal-open-ban"; 
+
 import Image from "next/image";
 import type { Metadata } from "next";
 
@@ -38,6 +39,7 @@ export default function loacl() {
         <Allinonemarque />
         {/* <DifferExper /> */}
         <Doit />   
+        <Modalbanner />
          <div className="b2b-branding-inere">
              <Image
                  src="/google.png"

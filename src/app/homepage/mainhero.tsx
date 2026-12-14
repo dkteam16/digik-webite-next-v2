@@ -45,8 +45,7 @@ const Hero = () => {
           muted
           loop
           playsInline
-          preload="none"
-          poster="/homelogo.png"
+          preload="none" 
         >
           <source src="/hero-video.mp4" type="video/mp4" />
         </video>

@@ -6,6 +6,8 @@ import DifferExper from "@/app/local-google-business-seo/differ-exper"
 import SEOProgram from "@/app/local-google-business-seo/seo-program"
 import Induskey from "@/app/local-google-business-seo/indus-key"
 import type { Metadata } from "next";
+import Modalbanner from "../common-components/modal-open-ban"; 
+
 
 export const metadata: Metadata = {
   title: "Local SEO for Manufacturing Companies in India",
@@ -39,6 +41,7 @@ export default function loacl() {
         <DifferExper />
         <SEOProgram />
         <Induskey />
+        <Modalbanner />
 
          <CommonCTA
       title="Stop Paying for Leads. Start Owning Them."

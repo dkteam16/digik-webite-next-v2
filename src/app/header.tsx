@@ -23,6 +23,8 @@ interface NavLink {
   label: string;
   href: string;
   menuKey?: keyof typeof menus;
+  /** true = click par link ki jagah playbook modal khulega */
+  openModal?: boolean;
 }
 
 /* =========================
@@ -30,7 +32,6 @@ interface NavLink {
 ========================= */
 
 const about: MenuItem[] = [
-
   {
     name: "Company",
     slug: "about-us",
@@ -38,12 +39,13 @@ const about: MenuItem[] = [
   },
   {
     name: "Media",
-    slug: "media",  
+    slug: "media",
     desc: "Our latest media features, insights, achievements, and perspectives on building high-performing, conversion-driven digital experiences.",
-  },  {
+  },
+  {
     name: "Blog",
     slug: "blogs",
-    desc: "Insights on conversion-driven websites, CRO, SEO, AI-ready digital experiences, and growth for modern B2B businesses.  ",
+    desc: "Insights on conversion-driven websites, CRO, SEO, AI-ready digital experiences, and growth for modern B2B businesses.",
   },
 ];
 
@@ -53,7 +55,7 @@ const about: MenuItem[] = [
 
 const services: MenuItem[] = [
   {
-    name: "AI Automations",
+    name: "AI Automation",
     slug: "ai-automations",
     desc: "Automate repetitive business processes, streamline workflows, and build intelligent AI-powered systems that help your business operate faster and smarter.",
   },
@@ -91,11 +93,12 @@ const services: MenuItem[] = [
     name: "Website Redesign For Industry",
     slug: "website-redesign-for-industry",
     desc: "Transform an outdated industrial website into a modern, conversion-driven digital experience built for growth.",
-  },{
+  },
+  {
     name: "All Services",
     slug: "all-services",
     desc: "Explore our conversion-driven website, SEO, branding, content, and digital solutions built to help B2B businesses grow.",
-  }
+  },
 ];
 
 /* =========================
@@ -103,12 +106,12 @@ const services: MenuItem[] = [
 ========================= */
 
 const industries: MenuItem[] = [
-  
   {
     name: "Auto Parts & Engineering",
     slug: "auto-parts-engineering",
     desc: "Conversion-driven websites and SEO built to showcase engineering capabilities and generate qualified B2B enquiries.",
-  }, {
+  },
+  {
     name: "Chemical & Pharmaceutical Manufacturers",
     slug: "chemical-pharmaceutical-manufacturers",
     desc: "Credible, SEO-ready websites that communicate complex product offerings clearly and build trust with B2B buyers.",
@@ -117,7 +120,8 @@ const industries: MenuItem[] = [
     name: "Cycle & Sports Equipment",
     slug: "cycle-sports-equipment",
     desc: "Digital experiences that showcase your products, strengthen your brand, and connect you with buyers worldwide.",
-  },{
+  },
+  {
     name: "Fasteners & Hardware",
     slug: "fasteners-hardware",
     desc: "High-performing websites designed to present your product range clearly and turn industrial searches into enquiries.",
@@ -132,11 +136,12 @@ const industries: MenuItem[] = [
     slug: "logistics-industrial",
     desc: "Strategic websites and SEO designed to build credibility, improve visibility, and generate B2B business enquiries.",
   },
-   {
+  {
     name: "Machine Tools & Precision",
     slug: "machine-tools-precision",
     desc: "Precision-focused digital experiences that showcase your technology, capabilities, and manufacturing expertise.",
-  },{
+  },
+  {
     name: "Packaging & Plastics",
     slug: "packaging-plastics",
     desc: "Conversion-driven websites that present your capabilities and product range while helping you attract qualified enquiries.",
@@ -146,9 +151,7 @@ const industries: MenuItem[] = [
     slug: "steel-metal-fabrication",
     desc: "Conversion-focused digital solutions that showcase your capabilities, projects, and expertise to serious buyers.",
   },
- 
-  
- {
+  {
     name: "All Industries",
     slug: "all-industries-page",
     desc: "Explore our specialised digital solutions for manufacturers, exporters, and B2B businesses across diverse industrial sectors.",
@@ -211,8 +214,13 @@ const leftLinks: NavLink[] = [
 
 const rightLinks: NavLink[] = [
   {
-    label: "Careers ",
+    label: "Careers",
     href: "/careers",
+  },
+  {
+    label: "Resources",
+    href: "#",
+    openModal: true, // click par playbook modal khulega
   },
   {
     label: "Contact",
@@ -229,9 +237,7 @@ export default function Header() {
 
   const isHome = pathname === "/";
 
-  const [openMenu, setOpenMenu] = useState<keyof typeof menus | null>(
-    null
-  );
+  const [openMenu, setOpenMenu] = useState<keyof typeof menus | null>(null);
 
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -260,9 +266,7 @@ export default function Header() {
   };
 
   /* Current active menu */
-  const activeMenu: MenuData | null = openMenu
-    ? menus[openMenu]
-    : null;
+  const activeMenu: MenuData | null = openMenu ? menus[openMenu] : null;
 
   /* Current selected item */
   const current: MenuItem | null = activeMenu
@@ -271,14 +275,13 @@ export default function Header() {
 
   return (
     <>
-     <header
-  onMouseLeave={() => setOpenMenu(null)}
-  className={`header ${isHome ? "headerHome" : "headerSolid"} ${
-    activeMenu ? "headerMenuOpen" : ""
-  }`}
->
+      <header
+        onMouseLeave={() => setOpenMenu(null)}
+        className={`header ${isHome ? "headerHome" : "headerSolid"} ${
+          activeMenu ? "headerMenuOpen" : ""
+        }`}
+      >
         <div className="inner">
-
           {/* =========================
               LEFT NAV
           ========================= */}
@@ -313,9 +316,7 @@ export default function Header() {
                   src="/homelogo.png"
                   alt="Digital Kangaroos"
                   width={208}
-                  height={57}
-                  sizes="208px"
-                  className="h-auto"
+                  height={36}
                   priority
                 />
               </Link>
@@ -327,13 +328,19 @@ export default function Header() {
           ========================= */}
 
           <nav className="nav navRight">
-
             {rightLinks.map((l) => (
               <Link
                 key={l.label}
                 href={l.href}
                 className="navLink"
                 onMouseEnter={() => setOpenMenu(null)}
+                onClick={(e) => {
+                  if (l.openModal) {
+                    e.preventDefault();
+                    setOpenMenu(null);
+                    window.dispatchEvent(new Event("open-modal"));
+                  }
+                }}
               >
                 {l.label}
               </Link>
@@ -359,39 +366,27 @@ export default function Header() {
             MEGA MENU
         ========================= */}
 
-        <div
-          className={`megaMenu ${
-            activeMenu ? "megaMenuOpen" : ""
-          }`}
-        >
+        <div className={`megaMenu ${activeMenu ? "megaMenuOpen" : ""}`}>
           {activeMenu && current && (
             <div className="megaMenuInner">
-
               {/* =========================
                   LEFT: SUBMENU ITEMS
               ========================= */}
 
               <ul className="itemList">
-
                 {activeMenu.items.map((item, i) => (
-                  <li
-                    key={item.slug}
-                    onMouseEnter={() => setActiveIndex(i)}
-                  >
+                  <li key={item.slug} onMouseEnter={() => setActiveIndex(i)}>
                     <Link
                       href={`/${item.slug}`}
                       onClick={() => setOpenMenu(null)}
                       className={`itemLink ${
-                        activeIndex === i
-                          ? "itemLinkActive"
-                          : ""
+                        activeIndex === i ? "itemLinkActive" : ""
                       }`}
                     >
                       {item.name}
                     </Link>
                   </li>
                 ))}
-
               </ul>
 
               {/* =========================
@@ -399,10 +394,7 @@ export default function Header() {
               ========================= */}
 
               <div className="detail">
-
-                <p className="detailDesc">
-                  {current.desc}
-                </p>
+                <p className="detailDesc">{current.desc}</p>
 
                 <Link
                   href="/contact-us"
@@ -410,7 +402,6 @@ export default function Header() {
                   className="ctaLink"
                 >
                   Have a project? Let’s talk
-
                   <span className="ctaIcon">
                     <svg
                       width="18"
@@ -426,7 +417,6 @@ export default function Header() {
                     </svg>
                   </span>
                 </Link>
-
               </div>
             </div>
           )}
@@ -437,10 +427,7 @@ export default function Header() {
           SEARCH MODAL
       ========================= */}
 
-      <SearchModal
-        open={searchOpen}
-        onClose={() => setSearchOpen(false)}
-      />
+      <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
     </>
   );
 }

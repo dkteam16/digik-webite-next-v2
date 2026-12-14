@@ -4,7 +4,8 @@ import CommonCTA from "../common-components/last-second"
 import Allinonemarque from "@/app/industrial-website-desgin/allinonemarque"
 import Againt from "@/app/website-redesign-for-industry/againt-you" 
 import Best from "@/app/website-redesign-for-industry/bestsale" 
- 
+import Modalbanner from "@/app/common-components/modal-open-ban"
+
 import Image from "next/image";
 import type { Metadata } from "next";
 
@@ -40,6 +41,7 @@ export default function loacl() {
         <Allinonemarque /> 
         <Againt />    
         <Best /> 
+        <Modalbanner />
        <div className="b2b-branding-inere">
              {/* <Image
                  src="/google.png"

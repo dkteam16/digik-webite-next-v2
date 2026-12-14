@@ -2,6 +2,10 @@
 import Image from 'next/image';
 import React, { useState } from 'react';
 import Link from "next/link";
+import Modal from "./Modal";
+
+
+
 export default function Footer() {
   const [linksOpen, setLinksOpen] = useState(false);
   const [nlEmail, setNlEmail] = useState("");
@@ -30,8 +34,9 @@ export default function Footer() {
     window.location.href = `mailto:${addr}`;
   };
 
-  return (
+  return (<><Modal />
     <footer className="dk-footer">
+        
       <div className="dk-footer-container">
         
         {/* COLUMN 1: LOGO & TAGLINE */}
@@ -212,6 +217,6 @@ export default function Footer() {
             </div>    
         </div>
       </div>  
-    </footer>
+    </footer></>
   );
 }

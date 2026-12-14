@@ -4,6 +4,7 @@ import Core from "@/app/all-services/core-service"
 import Oneagency from "@/app/all-services/one-agency"
 import Something from "@/app/all-services/something"
 import type { Metadata } from "next";
+import Modalbanner from "@/app/common-components/modal-open-ban"
 
 export const metadata: Metadata = {
   title: "Web Design, SEO & Digital Services for Industry",
@@ -17,7 +18,9 @@ export default function Allservices() {
       <Dotslide />
       <Core /> 
       <Oneagency />
+      <Modalbanner />
       <Something />
+      
     </div>
   );
 }

@@ -2396,7 +2396,44 @@ h2 br{display: none !Important;}
 .ai-automations .something {background: #f5f5f5;}    
 .niemaxopwkd .ai-automations__title{max-width: 100%;}   
 
-/* ---------- Mobile / tablet ---------- */
+.main-page .modal-banner-imfg,.ai-automations .modal-banner-imfg,.export-international .modal-banner-imfg,
+.b2b-branding .modal-banner-imfg,.corporate-photo .modal-banner-imfg,.local-google-business .modal-banner-imfg,
+.product-cata-web .modal-banner-imfg{ padding: 0 0 100px;} 
+
+.indsutrial-website-design .modal-banner-imfg,.website-redesign .modal-banner-imfg,
+.all-services .modal-banner-imfg{ padding: 100px 0 0px;} 
+
+.modal-banner-imfg{background:#fff; }
+.modal-banner-inner-sdf{max-width: 1618px;margin: auto;display:flex;justify-content: space-between;align-items: center;gap:48px;background:#F5F5F5;}
+.modal-banner-inner-sdf img{width:40%;}
+.modal-banner-inner-text{width:60%;}   
+.modal-banner-inner-text h2{font-size: 50px;line-height: 54px;margin: 0 0 20px;color:#333;font-weight:400;}
+.modal-banner-inner-text h2 span{color:#F4A31D;}
+.modal-banner-inner-text p{font-size: 20px;line-height: 24px;margin: 0 0 0px;color:#333;font-weight:600;margin: 0 0 20px;} 
+/* ---------- Mobile / tablet ---------- */  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 @media (max-width: 1600px) {
 .single-blog-layout{padding: 0 40px;}
@@ -2423,6 +2460,19 @@ h2 br{display: none !Important;}
 .solutions__list,.ai-automations .scopy-one-agency .mv-section-tops p{font-size: 18px;line-height: 22px;}
 .ai-automations .scopy-one-agency .mv-section-tops img {width: 120px;top:-40px;}
 
+.modal-banner-inner-text p{margin: 0 0 12px;font-size: 18px;}
+.modal-banner-inner-text h2{font-size: 40px;line-height: 44px;margin: 0 0 12px;}
+.modal-banner-inner-sdf{max-width: 90%;}
+
+.main-page .modal-banner-imfg, .ai-automations .modal-banner-imfg,
+.export-international .modal-banner-imfg, .b2b-branding .modal-banner-imfg,
+.corporate-photo .modal-banner-imfg, .local-google-business .modal-banner-imfg,
+.product-cata-web .modal-banner-imfg { padding: 0 0 80px;}
+
+.modal-banner-inner-text {width: 60%;padding: 0 50px 0 0;}
+.indsutrial-website-design .modal-banner-imfg, .website-redesign .modal-banner-imfg,
+ .all-services .modal-banner-imfg { padding: 60px 0px 0px;}
+
 
 } 
 @media (max-width: 1350px) {
@@ -2434,9 +2484,12 @@ h2 br{display: none !Important;}
         font-size: 18px;
         line-height: 22px;width: 100%;
     }
-
+.modal-banner-inner-text p{font-size: 16px;line-height:20px;}
 .ai-automations__title,.solutions__title, .ai-automations .scopy-one-agency .mv-section-tops h2,
 .solutions__title, .ai-automations .scopy-one-agency .mv-section-tops h2{font-size:35px;line-height:39px;}
+.modal-banner-inner-text h2{font-size: 30px;line-height: 34px;}
+
+.modal-banner-imfg .main-banneretntn{margin:0;padding:0;} 
 }
 
 
@@ -2448,6 +2501,20 @@ h2 br{display: none !Important;}
  .solutions__card-desc, .solutions__list, .ai-automations .scopy-one-agency .mv-section-tops p {font-size: 16px;line-height: 20px;}
 
 }
+
+@media (max-width: 1100px) { 
+.main-page .modal-banner-imfg,.ai-automations .modal-banner-imfg,
+.export-international .modal-banner-imfg, .b2b-branding .modal-banner-imfg,
+.corporate-photo .modal-banner-imfg, .local-google-business .modal-banner-imfg,
+.product-cata-web .modal-banner-imfg {padding: 0px 0 50px;}
+
+.modal-banner-inner-sdf {max-width: 95%;padding: 40px;border-radius: 20px;}
+.modal-banner-inner-text{padding:0;}
+
+}
+
+
+
 
 
 @media (max-width: 900px) {
@@ -2468,71 +2535,43 @@ h2 br{display: none !Important;}
 
 /* MOBILE */
 @media (max-width: 600px) {
-  .blog-page {
-   padding: 25px 15px 45px;
- }
-
+.blog-page {padding: 25px 15px 45px;}
+.modal-banner-inner-sdf{flex-wrap: wrap;}
 .ai-automations .scopy-one-agency .mv-section-tops img{position: relative;top:0;margin:0 auto 20px;width:100px;}
-.ai-automations .scopy-one-agency .mv-container .mv-card {
-        padding: 19px 19px 19px 15px;
-    }
- .ai-automations .scopy-one-agency .mv-section-tops h2 {
-    color: #333;
-    width: 100%;}
-  .blog-heading {
-   font-size: 28px;
- }
-  .blog-grid {
-   grid-template-columns: 1fr;
-   gap: 15px;
- }
-  .blog-title {
-   font-size: 14px;
- }
-     .single-blog {
-        padding: 40px 0;
-    }
-    .single-blog-layout{padding:0 16px;}
-        .single-blog-title, .contact-form h2 {
-        font-size: 18px;
-        line-height: 23px;
-    }
-    .single-blog-content p,.single-blog-excerpt{    font-size: 14px; 
-    line-height: 18px;}
-    .single-blog-back {
-    margin-top: 20px;
-}
-    .side-card-title {
-        font-size: 16px;line-height:20px;
-    }
-
-.blog-heading{
-    margin: 12px 0;}
-.blog-container { 
-    padding: 0px;  
-}
+.ai-automations .scopy-one-agency .mv-container .mv-card {padding: 19px 19px 19px 15px;}
+.modal-banner-inner-sdf{max-width: 90%;gap:20px;}
+.modal-banner-inner-sdf img,.modal-banner-inner-text {width: 100%;}
+.modal-banner-inner-text h2 {font-size: 28px;line-height: 32px;}
+.modal-banner-inner-text p {margin: 12px 0 5px;}
+.modal-banner-inner-sdf{padding: 20px;}
+.ai-automations .scopy-one-agency .mv-section-tops h2 {color: #333;width: 100%;}
+.blog-heading {font-size: 28px;}
+.blog-grid {grid-template-columns: 1fr;gap: 15px; }
+.blog-title {  font-size: 14px; }
+.single-blog {padding: 40px 0;}
+.single-blog-layout{padding:0 16px;}
+.single-blog-title, .contact-form h2 {font-size: 18px;line-height: 23px;}
+.single-blog-content p,.single-blog-excerpt{font-size: 14px;line-height: 18px;}
+.single-blog-back {margin-top: 20px;}
+.side-card-title {font-size: 16px;line-height:20px;}
+.blog-heading{margin: 12px 0;}
+.blog-container { padding: 0px;}
 .solutions__grid {grid-template-columns: 1fr;}
-
-.ai-automations__inner,.solutions__inner {
-        width: 95%;
-    }
-    .solutions {
-        padding: 30px 0 30px;
-    }
-
+.ai-automations__inner,.solutions__inner {width: 95%;}
+.solutions {padding: 30px 0 30px;}
 .ai-automations .scopy-one-agency{padding: 30px 0 0;}
-    .ai-automations__copy{padding: 0 16px;}
+.ai-automations__copy{padding: 0 16px;}
 .ai-automations__eyebrow{margin:0 0 6px;}
 .ai-automations__title{margin:0 0 12px;}
-.ai-automations-iner {
-        padding: 30px 0;
-    }
-    .ai-automations__title, .solutions__title, .ai-automations .scopy-one-agency .mv-section-tops h2, .solutions__title, .ai-automations .scopy-one-agency .mv-section-tops h2 {
-        font-size: 28px;
-        line-height: 32px;
-    }
+.ai-automations-iner {padding: 30px 0;}
 
+.ai-automations__title, .solutions__title, .ai-automations .scopy-one-agency .mv-section-tops h2,
+ .solutions__title, .ai-automations .scopy-one-agency .mv-section-tops h2 {font-size: 28px;line-height: 32px;}
 
-
+.indsutrial-website-design .modal-banner-imfg, .website-redesign .modal-banner-imfg,
+ .all-services .modal-banner-imfg { padding: 40px 0px 0px;}
+.main-page .modal-banner-imfg, .ai-automations .modal-banner-imfg, .export-international .modal-banner-imfg, .b2b-branding .modal-banner-imfg, .corporate-photo .modal-banner-imfg, .local-google-business .modal-banner-imfg, .product-cata-web .modal-banner-imfg {
+        padding: 0px 0 40px;
+    } 
 }
 

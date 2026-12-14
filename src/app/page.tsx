@@ -11,6 +11,8 @@ import GeneralAgency from "./homepage/general-agency"
 import Kangaroo from "./homepage/kangaro"
 import Stalk from "./homepage/stalkus"
 import Testimonials from "./homepage/testimonial"
+import ModalBanner from "./common-components/modal-open-ban" 
+
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -44,7 +46,8 @@ export default function Home() {
          <Ourlatest />
          <Build />
          <WebSeo />
-         <Client />
+         <ModalBanner />
+         <Client />  
          <Faq />
          <BrifRank />
          <GeneralAgency />

@@ -15,27 +15,24 @@ interface MobileMenuGroup {
   label: string;
   href: string;
   items: MobileSubItem[];
+  /** true = click par link ki jagah playbook modal khulega */
+  openModal?: boolean;
 }
 
 /* =========================
    ABOUT
 ========================= */
 const aboutItems: MobileSubItem[] = [
-
   { name: "Company", slug: "about-us" },
   { name: "Media", slug: "media" },
-    { name: "Blog", slug: "blogs" },
+  { name: "Blog", slug: "blogs" },
 ];
 
 /* =========================
    SERVICES
 ========================= */
 const servicesItems: MobileSubItem[] = [
-  {
-    name: "AI Automations",
-    slug: "ai-automations",
-    // desc: "Automate repetitive business processes, streamline workflows, and build intelligent AI-powered systems that help your business operate faster and smarter.",
-  },
+  { name: "AI Automation", slug: "ai-automations" },
   { name: "B2B Branding", slug: "b2b-branding" },
   {
     name: "Corporate Photography & Videography",
@@ -53,30 +50,29 @@ const servicesItems: MobileSubItem[] = [
    INDUSTRIES
 ========================= */
 const industriesItems: MobileSubItem[] = [
-  
   { name: "Auto Parts & Engineering", slug: "auto-parts-engineering" },
-    {
+  {
     name: "Chemical & Pharmaceutical Manufacturers",
     slug: "chemical-pharmaceutical-manufacturers",
   },
   { name: "Cycle & Sports Equipment", slug: "cycle-sports-equipment" },
-   { name: "Fasteners & Hardware", slug: "fasteners-hardware" },
+  { name: "Fasteners & Hardware", slug: "fasteners-hardware" },
   { name: "Hosiery & Textile Exporters", slug: "hosiery-textile-exporters" },
   { name: "Logistics & Industrial", slug: "logistics-industrial" },
   { name: "Machine Tools & Precision", slug: "machine-tools-precision" },
   { name: "Packaging & Plastics", slug: "packaging-plastics" },
   { name: "Steel & Metal Fabrication", slug: "steel-metal-fabrication" },
-  
   { name: "All Industries", slug: "all-industries-page" },
 ];
 
-/* Desktop jaisa order: About, Services, Industries, Work, Careers, Contact, Search */
+/* Desktop jaisa order: About, Services, Industries, Work, Careers, Resources, Contact, Search */
 const menuGroups: MobileMenuGroup[] = [
   { label: "ABOUT", href: "#", items: aboutItems },
   { label: "SERVICES", href: "#", items: servicesItems },
   { label: "INDUSTRIES", href: "#", items: industriesItems },
   { label: "WORK", href: "/work", items: [] },
   { label: "CAREERS", href: "/careers", items: [] },
+  { label: "RESOURCES", href: "#", items: [], openModal: true },
   { label: "CONTACT", href: "/contact-us", items: [] },
   { label: "SEARCH", href: "/search", items: [] },
 ];
@@ -94,7 +90,7 @@ export default function MobileHeader() {
     setOpenGroup(null);
   }, [pathname]);
 
-  // Sirf drawer khula ho tab scroll lock. (Drawer band hote hi search modal
+  // Sirf drawer khula ho tab scroll lock. (Drawer band hote hi search/playbook modal
   // khulta hai, to yahan overflow "" set nahi karna warna modal ka lock hat jata hai)
   useEffect(() => {
     if (!drawerOpen) return;
@@ -135,10 +131,10 @@ export default function MobileHeader() {
                 <Image
                   src="/homelogo.png"
                   alt="logo"
-                  width={426}
-                  height={117}
-                  sizes="160px"
-                  className="imagee-stlak h-auto"
+                  width={0}
+                  height={0}
+                  sizes="70vw"
+                  className="imagee-stlak"
                   priority
                 />
               </Link>
@@ -236,6 +232,17 @@ export default function MobileHeader() {
                   >
                     {group.label}
                   </button>
+                ) : group.openModal ? (
+                  <button
+                    type="button"
+                    className="mobileNavLink"
+                    onClick={() => {
+                      setDrawerOpen(false);
+                      window.dispatchEvent(new Event("open-modal"));
+                    }}
+                  >
+                    {group.label}
+                  </button>
                 ) : (
                   <Link
                     href={group.href}
@@ -253,5 +260,5 @@ export default function MobileHeader() {
 
       <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
     </>
-  );         
-}      
+  );
+}

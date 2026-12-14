@@ -5,7 +5,8 @@ import Normal from "@/app/ai-automations/normal-text";
 import Automation from "@/app/ai-automations/automation";
 import Allinonemarque from "@/app/industrial-website-desgin/allinonemarque"
 import Image from "next/image";
-import CommonCTA from "../common-components/last-industries"
+import CommonCTA from "../common-components/last-industries";
+import Modalbanner from "../common-components/modal-open-ban";
 
 export const metadata: Metadata = {
   title: {
@@ -22,6 +23,7 @@ export default function AiAutomations() {
       <AIsection />
       <Automation />
       <Normal />  
+     <Modalbanner />
       <div className="b2b-branding-inere allindus-btn">
                    <Image
                        src="/google.png"
