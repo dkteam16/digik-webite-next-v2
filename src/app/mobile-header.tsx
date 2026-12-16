@@ -72,7 +72,7 @@ const menuGroups: MobileMenuGroup[] = [
   { label: "INDUSTRIES", href: "#", items: industriesItems },
   { label: "WORK", href: "/work", items: [] },
   { label: "CAREERS", href: "/careers", items: [] },
-  { label: "RESOURCES", href: "#", items: [], openModal: true },
+  { label: "RESOURCES", href: "/resources", items: [], }, 
   { label: "CONTACT", href: "/contact-us", items: [] },
   { label: "SEARCH", href: "/search", items: [] },
 ];

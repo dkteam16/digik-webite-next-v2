@@ -219,8 +219,8 @@ const rightLinks: NavLink[] = [
   },
   {
     label: "Resources",
-    href: "#",
-    openModal: true, // click par playbook modal khulega
+    href: "/resources",
+   // openModal: true,  
   },
   {
     label: "Contact",

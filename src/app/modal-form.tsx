@@ -15,7 +15,7 @@ export default function Modalform() {
     const link = document.createElement("a");
 
     link.href =
-      "/Digital_Kangaroos_2027_Digital_Transformation_Playbook_Refined.pdf";
+      "/2027-Digital-Transformation-Playbook.pdf";
 
     link.download = "2027-Digital-Transformation-Playbook.pdf";
 

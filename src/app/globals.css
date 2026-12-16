@@ -2261,7 +2261,10 @@ h2 br{display: none !Important;}
 .main-page .faqq .btn-arrow-left.font-bold,.main-page .faqq  .btn-arrow-right.font-bold,
 .main-page .web-seo .btn-arrow-left.font-bold,.main-page .web-seo  .btn-arrow-right.font-bold{display: block;} */
 }
-        
+@media screen and (max-width:400px){
+.ts-right-side{height: 275px;}    
+
+}     
 
 /* ===================================blogs============================================= */
 
@@ -2412,7 +2415,7 @@ h2 br{display: none !Important;}
 .modal-banner-inner-text p{font-size: 20px;line-height: 24px;margin: 0 0 0px;color:#333;font-weight:600;margin: 0 0 20px;} 
 /* ---------- Mobile / tablet ---------- */  
 
-
+.modal-banner-resource .modal-banner-imfg{background: #f5f5f5;padding: 40px 0 40px} 
 
 
 
@@ -2568,6 +2571,7 @@ h2 br{display: none !Important;}
 .ai-automations__title, .solutions__title, .ai-automations .scopy-one-agency .mv-section-tops h2,
  .solutions__title, .ai-automations .scopy-one-agency .mv-section-tops h2 {font-size: 28px;line-height: 32px;}
 
+ .modal-banner-resource     .modal-banner-inner-sdf {padding: 0px;    }
 .indsutrial-website-design .modal-banner-imfg, .website-redesign .modal-banner-imfg,
  .all-services .modal-banner-imfg { padding: 40px 0px 0px;}
 .main-page .modal-banner-imfg, .ai-automations .modal-banner-imfg, .export-international .modal-banner-imfg, .b2b-branding .modal-banner-imfg, .corporate-photo .modal-banner-imfg, .local-google-business .modal-banner-imfg, .product-cata-web .modal-banner-imfg {

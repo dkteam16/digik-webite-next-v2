@@ -5,6 +5,7 @@ import Link from "next/link";
 
 export default function ModalBanner() {
   return (
+    
     <section className="modal-banner-imfg">
       <div className="modal-banner-inner-sdf">
         <Image
@@ -59,6 +60,6 @@ export default function ModalBanner() {
           </div>
         </div>
       </div>
-    </section>
+    </section> 
   );
 }
